@@ -1,0 +1,6 @@
+{
+  "appId": "com.zfd.cadena",
+  "appName": "Cadena",
+  "webDir": "web",
+  "android": { "allowMixedContent": false }
+}
